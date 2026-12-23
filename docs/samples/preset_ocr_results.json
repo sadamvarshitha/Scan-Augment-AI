@@ -1,0 +1,50 @@
+[
+ {
+  "setting": "Original (clean)",
+  "seeds": 1,
+  "CER_mean": 0.004314994606256742,
+  "WER_mean": 0.02564102564102564,
+  "CER_min": 0.004314994606256742,
+  "CER_max": 0.004314994606256742
+ },
+ {
+  "setting": "Old Legal Document",
+  "seeds": 4,
+  "CER_mean": 0.24703344120819848,
+  "WER_mean": 0.27564102564102566,
+  "CER_min": 0.007551240560949299,
+  "CER_max": 0.9557713052858684
+ },
+ {
+  "setting": "Poor Quality Photocopy",
+  "seeds": 4,
+  "CER_mean": 0.07578209277238404,
+  "WER_mean": 0.2644230769230769,
+  "CER_min": 0.061488673139158574,
+  "CER_max": 0.09061488673139159
+ },
+ {
+  "setting": "Low-Quality Scanner",
+  "seeds": 4,
+  "CER_mean": 0.5329018338727076,
+  "WER_mean": 0.6474358974358975,
+  "CER_min": 0.13160733549083065,
+  "CER_max": 1.0
+ },
+ {
+  "setting": "Faded Historical Agreement",
+  "seeds": 4,
+  "CER_mean": 0.38403451995685006,
+  "WER_mean": 0.4246794871794872,
+  "CER_min": 0.07011866235167206,
+  "CER_max": 0.7378640776699029
+ },
+ {
+  "setting": "Damaged Paper Document",
+  "seeds": 4,
+  "CER_mean": 0.3152642934196332,
+  "WER_mean": 0.5224358974358974,
+  "CER_min": 0.17475728155339806,
+  "CER_max": 0.5868392664509169
+ }
+]

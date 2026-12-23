@@ -1,0 +1,16 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+opencv-python-headless>=4.8
+numpy>=1.26
+Pillow>=10.0
+pytesseract>=0.3.10
+pymupdf>=1.24        # PDF page extraction (fallback: pdf2image + poppler)
+pdf2image>=1.17      # optional fallback
+reportlab>=4.0
+matplotlib>=3.8
+argon2-cffi>=23.1
+httpx>=0.27
+# --- optional (not needed for the app to work) ---
+# paddlepaddle paddleocr          # second OCR engine
+# diffusers transformers torch    # optional diffusion paper-texture plug-in
